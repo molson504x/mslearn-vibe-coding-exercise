@@ -1,0 +1,39 @@
+FRUIT SHOP - LEFT NAVIGATION WIREFRAME
+
+STATE A: EXPANDED (viewport >= 300px)
++----------------------+
+|  FRUIT SHOP          |
+|----------------------|
+|  [Products]          |
+|  [ProductDetails]    |
+|  [ShoppingCart]      |
+|  [Checkout]          |
+|----------------------|
+|  Cart Items: 3       |
+|  Subtotal: $8.40     |
++----------------------+
+
+STATE B: COLLAPSED (viewport < 300px)
++--------+
+| FS     |
+|--------|
+| [P]    |
+| [PD]   |
+| [SC]   |
+| [CK]   |
++--------+
+
+ALTERNATE COLLAPSED LABELS
++--------+
+| FS     |
+|--------|
+| [P]    |
+| [D]    |
+| [C]    |
+| [CO]   |
++--------+
+
+BEHAVIOR NOTES
+- Left nav remains visible and functional in expanded and collapsed states.
+- At widths below 300px, labels collapse to abbreviations.
+- Clicking any nav item routes to the corresponding page.

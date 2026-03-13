@@ -1,0 +1,30 @@
+SHOPPING CART PAGE WIREFRAME
+
++----------------------+---------------------------------------------------+
+| LEFT NAV             | Shopping Cart                                      |
+| [Products]           |---------------------------------------------------|
+| [ProductDetails]     | Item                 Qty     Unit      Line Total |
+| [ShoppingCart]*      |---------------------------------------------------|
+| [Checkout]           | Red Apple            [2]     $1.20     $2.40      |
+|                      | Banana Bunch         [3]     $0.60     $1.80      |
+|                      | Strawberry Pack      [1]     $4.00     $4.00      |
+|                      |                                                   |
+|                      | Actions per row: [Update Qty] [Remove]            |
+|                      |---------------------------------------------------|
+|                      | Subtotal:                               $8.20      |
+|                      | [Continue Shopping]   [Proceed to Checkout]       |
++----------------------+---------------------------------------------------+
+
+EMPTY CART STATE
++----------------------+---------------------------------------------------+
+| LEFT NAV             | Shopping Cart                                      |
+| ...                  |---------------------------------------------------|
+|                      | Your cart is empty.                                |
+|                      | [Go to Products]                                   |
++----------------------+---------------------------------------------------+
+
+REQUIRED ELEMENTS
+- Item rows with quantity, unit price, and line total
+- Update quantity action
+- Remove item action
+- Subtotal display

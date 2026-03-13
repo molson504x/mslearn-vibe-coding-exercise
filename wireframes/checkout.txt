@@ -1,0 +1,23 @@
+CHECKOUT PAGE WIREFRAME
+
++----------------------+---------------------------------------------------+
+| LEFT NAV             | Checkout                                           |
+| [Products]           |---------------------------------------------------|
+| [ProductDetails]     | Order Summary                                      |
+| [ShoppingCart]       |---------------------------------------------------|
+| [Checkout]*          | Red Apple x2                         $2.40         |
+|                      | Banana Bunch x3                      $1.80         |
+|                      | Strawberry Pack x1                   $4.00         |
+|                      |---------------------------------------------------|
+|                      | Total                                  $8.20       |
+|                      |                                                   |
+|                      | [Process Order]                                   |
+|                      |                                                   |
+|                      | On success: "Order processed (prototype)."        |
++----------------------+---------------------------------------------------+
+
+REQUIRED ELEMENTS
+- Itemized order summary
+- Total price
+- Process Order action
+- Confirmation message/state after processing

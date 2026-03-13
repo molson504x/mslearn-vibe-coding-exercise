@@ -1,0 +1,23 @@
+PRODUCT DETAILS PAGE WIREFRAME
+
++----------------------+---------------------------------------------------+
+| LEFT NAV             | Product Details                                    |
+| [Products]           |---------------------------------------------------|
+| [ProductDetails]*    | [< Back to Products]                               |
+| [ShoppingCart]       |                                                   |
+| [Checkout]           |                 🍓                                 |
+|                      |            Strawberry Pack                         |
+|                      |  Fresh strawberries ideal for desserts             |
+|                      |                                                   |
+|                      |  Price: $4.00 / 12 oz                              |
+|                      |  Quantity: [-][1][+]                               |
+|                      |  [Add to Cart]                                     |
+|                      |                                                   |
+|                      |  (Optional) Related products row                   |
++----------------------+---------------------------------------------------+
+
+REQUIRED ELEMENTS
+- Selected product emoji, name, description, price per unit
+- Quantity selector
+- Add to Cart action
+- Back to Products action

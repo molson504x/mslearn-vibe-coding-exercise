@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fruit Shop Prototype</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="left-nav" aria-label="Primary navigation">
+      <div class="brand">
+        <span class="brand-full">FRUIT SHOP</span>
+        <span class="brand-short">FS</span>
+      </div>
+
+      <nav>
+        <button class="nav-link" data-route="products" data-short="P">
+          <span class="nav-emoji" aria-hidden="true">🍒</span>
+          <span class="label-full">Products</span>
+          <span class="label-short">P</span>
+        </button>
+        <button class="nav-link" data-route="product-details" data-short="PD">
+          <span class="nav-emoji" aria-hidden="true">🔎</span>
+          <span class="label-full">ProductDetails</span>
+          <span class="label-short">PD</span>
+        </button>
+        <button class="nav-link" data-route="shopping-cart" data-short="SC">
+          <span class="nav-emoji" aria-hidden="true">🛒</span>
+          <span class="label-full">ShoppingCart</span>
+          <span class="label-short">SC</span>
+        </button>
+        <button class="nav-link" data-route="checkout" data-short="CK">
+          <span class="nav-emoji" aria-hidden="true">🧾</span>
+          <span class="label-full">Checkout</span>
+          <span class="label-short">CK</span>
+        </button>
+      </nav>
+
+      <section class="nav-cart-summary" id="navCartSummary" aria-live="polite"></section>
+    </aside>
+
+    <main class="page-content" id="pageContent" tabindex="-1"></main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

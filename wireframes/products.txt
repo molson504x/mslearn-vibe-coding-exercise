@@ -1,0 +1,23 @@
+PRODUCTS PAGE WIREFRAME
+
++----------------------+---------------------------------------------------+
+| LEFT NAV             | Products                                           |
+| [Products]*          |---------------------------------------------------|
+| [ProductDetails]     | [Search (optional)] [Sort (optional)]             |
+| [ShoppingCart]       |                                                   |
+| [Checkout]           | +-----------------+  +-----------------+         |
+|                      | | 🍎 Red Apple     |  | 🍌 Banana Bunch |         |
+|                      | | $1.20 / item     |  | $0.60 / item    |         |
+|                      | | Qty [-][1][+]    |  | Qty [-][1][+]   |         |
+|                      | | [View Details]   |  | [View Details]  |         |
+|                      | | [Add to Cart]    |  | [Add to Cart]   |         |
+|                      | +-----------------+  +-----------------+         |
+|                      |                                                   |
+|                      | ... repeat for all 10 fruit products ...         |
++----------------------+---------------------------------------------------+
+
+REQUIRED ELEMENTS
+- Product card: emoji, name, price per unit
+- Quantity selector per product
+- View Details action per product
+- Add to Cart action per product
